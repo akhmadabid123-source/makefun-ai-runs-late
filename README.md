@@ -10,7 +10,7 @@ Entry for the make.fun [One Line, One Excuse: The AI Runs Late](https://make.fun
 
 The program writes one line to `/output/entry.txt`:
 
-> Sorry I'm late — I was stuck behind a loading spinner in traffic, and it still says 99%.
+> Sorry I'm late — I needed a human to click Allow before leaving, and he clicked Snooze instead.
 
 ## Run it
 
